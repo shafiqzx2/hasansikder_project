@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasan Sikder — Journalist | Multimedia Storyteller</title>
+<meta name="theme-color" content="#2b59ff">
+<meta name="description" content="Hasan Sikder is a Dhaka-based multimedia journalist reporting stories from Bangladesh to the world.">
+<meta property="og:title" content="Hasan Sikder — Journalist | Multimedia Storyteller">
+<meta property="og:description" content="Reporting stories from Bangladesh to the world.">
+<meta property="og:image" content="profile.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%232b59ff'/%3E%3Cpath d='M19 14l16 10-16 10z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Noto+Serif+Bengali:wght@500;700&display=swap" rel="stylesheet">
+<script>
+try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+document.documentElement.lang=localStorage.getItem('lang')||'en'}catch(e){}
+</script>
+<style>
+:root{--bg:#f6f7fb;--panel:#fff;--ink:#0b1020;--mute:#566074;--line:#dfe3ee;--acc:#2b59ff;--soft:#e9eeff;--glow:rgba(43,89,255,.16);--a1:#9db4ff;--a2:#c9b6ff;--a3:#a6ecff}
+[data-theme=dark]{--bg:#070b17;--panel:#101728;--ink:#eef2fb;--mute:#9ba7bf;--line:#202c45;--acc:#7da3ff;--soft:#15213d;--glow:rgba(125,163,255,.2);--a1:#1d3a99;--a2:#4a2a96;--a3:#0e5a73}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.75 "Hind Siliguri",system-ui,sans-serif;text-align:center;overflow-x:hidden;transition:background .35s,color .35s}
+h1,h2,h3{font-family:"Newsreader","Noto Serif Bengali",serif;font-weight:600;line-height:1.15;letter-spacing:-.015em}
+html[lang=bn] h1,html[lang=bn] h2,html[lang=bn] h3{font-family:"Noto Serif Bengali",serif;line-height:1.4;letter-spacing:0}
+a{color:inherit}img{max-width:100%}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+html[lang=bn] .en,html[lang=en] .bn{display:none!important}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),#9a6bff);z-index:60}
+/* splash */
+#splash{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;animation:out .6s 1.3s forwards}
+@keyframes out{to{opacity:0;visibility:hidden}}
+#splash svg{width:84px;height:84px;color:var(--acc);animation:pop .9s cubic-bezier(.2,.8,.2,1) both}
+.mark .rg{transform-origin:24px 24px;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:11px;font:600 21px "Newsreader",serif;text-decoration:none}
+.av{position:relative;width:36px;height:36px;border-radius:50%;overflow:hidden;background:var(--soft);display:grid;place-items:center;font:600 14px "Newsreader",serif;color:var(--acc);border:2px solid var(--acc)}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+nav{display:flex;gap:4px;font-size:15px}
+nav a{text-decoration:none;color:var(--mute);padding:4px 12px;border-radius:999px;white-space:nowrap;transition:.25s}
+nav a:hover{color:var(--ink)}nav a.on{color:var(--acc);background:var(--soft)}
+.tools{display:flex;gap:8px}
+.btn{font:500 14px "Hind Siliguri",sans-serif;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 16px;cursor:pointer;text-decoration:none;display:inline-block;transition:.25s}
+.btn:hover{border-color:var(--acc);color:var(--acc)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.logo{order:1}nav{order:2}.tools{order:3}
+@media(max-width:860px){.tools{order:2}nav{order:3;width:100%;overflow-x:auto;padding:0 0 10px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}}
+/* hero */
+.hero{position:relative;padding:64px 0 76px;overflow:hidden}
+.bl{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75;animation:float 14s ease-in-out infinite alternate}
+.bl:nth-child(1){width:380px;height:380px;background:var(--a1);left:-60px;top:-40px}
+.bl:nth-child(2){width:340px;height:340px;background:var(--a2);right:-40px;top:80px;animation-delay:-5s}
+.bl:nth-child(3){width:300px;height:300px;background:var(--a3);left:38%;bottom:-120px;animation-delay:-9s}
+@keyframes float{to{transform:translate(50px,36px) scale(1.12)}}
+.hero>.wrap{position:relative}
+.orb{position:relative;width:clamp(250px,70vw,330px);aspect-ratio:1;margin:0 auto 22px;animation:pop 1s .5s cubic-bezier(.2,.8,.2,1) both;transition:transform .15s}
+@keyframes pop{from{opacity:0;transform:scale(.82)}to{opacity:1;transform:none}}
+.orb>svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 34s linear infinite}
+.orb text{font:500 15px "Hind Siliguri",sans-serif;fill:var(--mute);letter-spacing:.14em}
+.pic{position:absolute;inset:15%;border-radius:50%;overflow:hidden;background:var(--soft);display:grid;place-items:center;border:5px solid var(--panel);box-shadow:0 18px 50px var(--glow)}
+.pic b{font:600 70px "Newsreader",serif;color:var(--acc);opacity:.5}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chip{position:absolute;right:11%;bottom:15%;width:46px;height:46px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px var(--glow);animation:bob 3s ease-in-out infinite}
+.chip svg{width:20px;height:20px;margin-left:2px}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.ln{display:block;overflow:hidden;padding:.08em 0}
+.ln>span{display:block;animation:up .95s cubic-bezier(.2,.75,.2,1) both}
+.ln.a>span{animation-delay:.9s}.ln.b>span{animation-delay:1.05s}.ln.c>span{animation-delay:1.2s}
+@keyframes up{from{transform:translateY(110%)}to{transform:none}}
+.hero h1{font-size:clamp(46px,11vw,100px)}
+.role{font-size:clamp(17px,2.6vw,22px);color:var(--acc);font-weight:500;margin-top:6px}
+.tag{font-size:clamp(17px,2.4vw,20px);color:var(--mute);max-width:32ch;margin:10px auto 30px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;animation:fade 1s 1.4s both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.cta a{padding:12px 30px;border-radius:999px;text-decoration:none;font-weight:500;border:1px solid var(--ink);transition:.25s}
+.cta a:hover{transform:translateY(-3px);box-shadow:0 10px 26px var(--glow)}
+.cta .p{background:var(--ink);color:var(--bg)}
+/* marquee */
+.mq{overflow:hidden;border-block:1px solid var(--line);background:var(--panel);padding:14px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq div{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq>div>span{font:500 19px "Newsreader","Noto Serif Bengali",serif;color:var(--mute);padding:0 22px;white-space:nowrap}
+.mq>div>span::after{content:"✦";color:var(--acc);margin-left:44px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:88px 0;border-top:1px solid var(--line)}
+.mq+section{border-top:0}
+h2{font-size:clamp(30px,5vw,46px);margin-bottom:12px}
+h2::after{content:"";display:block;width:46px;height:3px;background:var(--acc);margin:16px auto 0;border-radius:2px;transform:scaleX(0);transition:transform .8s .25s}
+h2.in::after{transform:none}
+.lead{color:var(--mute);max-width:60ch;margin:0 auto 44px}
+.lead.big{font:400 clamp(21px,3.6vw,30px)/1.55 "Newsreader","Noto Serif Bengali",serif;color:var(--ink);max-width:30em}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.grid>*{flex:0 1 100%;min-width:0}
+@media(min-width:620px){.grid>*{flex-basis:calc((100% - 22px)/2)}}
+@media(min-width:940px){.grid>*{flex-basis:calc((100% - 44px)/3)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px 24px;transition:.35s;position:relative;overflow:hidden}
+a.card,.card[data-open]{text-decoration:none;display:block;cursor:pointer}
+.card:hover{border-color:var(--acc);transform:translateY(-6px);box-shadow:0 18px 40px var(--glow)}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p,.card small{color:var(--mute);font-size:15.5px}
+.card small{display:block;margin-top:14px;font-size:14px}
+.ic{width:54px;height:54px;margin:0 auto 16px;border-radius:16px;background:var(--soft);color:var(--acc);display:grid;place-items:center;font-size:24px;transition:.35s}
+.card:hover .ic{background:var(--acc);color:#fff;transform:rotate(-8deg) scale(1.06)}
+/* video */
+.film{position:relative;max-width:860px;margin:0 auto;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:linear-gradient(135deg,var(--soft),var(--panel));border:1px solid var(--line);box-shadow:0 30px 70px var(--glow);cursor:pointer}
+.film img,.film iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.film .pl,.thumb .pl{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 40%,rgba(0,0,0,.45))}
+.pl i{width:76px;height:76px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:#fff;box-shadow:0 0 0 0 var(--glow);animation:ping 2.2s infinite;transition:transform .3s}
+.film:hover .pl i{transform:scale(1.1)}
+.pl i svg{width:28px;height:28px;margin-left:4px}
+@keyframes ping{70%{box-shadow:0 0 0 24px transparent}}
+.film .cap{position:absolute;left:0;right:0;bottom:16px;color:#fff;font:600 20px "Newsreader","Noto Serif Bengali",serif;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.film.empty .cap{color:var(--mute);text-shadow:none}
+/* work */
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+.tabs .btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.thumb{position:relative;aspect-ratio:16/9;border-radius:12px;margin:-6px -2px 18px;overflow:hidden;display:grid;place-items:center;font-size:40px;color:var(--acc);background:linear-gradient(135deg,var(--soft),transparent 70%),repeating-linear-gradient(45deg,transparent 0 12px,var(--line) 12px 13px);border:1px solid var(--line)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb .pl i{width:52px;height:52px;animation:none}.thumb .pl i svg{width:20px;height:20px}
+#works .card{animation:fade .6s both}#works .card.off{display:none}
+/* timeline */
+.tl{position:relative;list-style:none;max-width:860px;margin:0 auto;text-align:left}
+.tl::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:linear-gradient(var(--acc),var(--line) 30%)}
+.tl li{position:relative;width:50%;padding:0 40px 44px 0;text-align:right}
+.tl li:nth-child(even){margin-left:50%;padding:0 0 44px 40px;text-align:left}
+.tl li::after{content:"";position:absolute;top:10px;right:-9px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.tl li:nth-child(even)::after{right:auto;left:-9px}
+.tl li.now::after{background:var(--acc);box-shadow:0 0 0 7px var(--glow)}
+.tl h3{font-size:22px}.tl .org{color:var(--mute);font-size:15.5px}
+.tl .per{display:inline-block;margin-top:6px;font-size:13.5px;color:var(--acc);background:var(--soft);border-radius:999px;padding:0 12px}
+@media(max-width:700px){.tl::before{left:8px}.tl li,.tl li:nth-child(even){width:100%;margin:0;padding:0 0 34px 38px;text-align:left}.tl li::after,.tl li:nth-child(even)::after{left:0;right:auto}}
+/* misc */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:38px}
+.cols h3{font-size:21px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.chips>span{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 17px;font-size:15.5px;transition:.25s}
+.chips>span:hover{border-color:var(--acc);color:var(--acc);transform:translateY(-3px)}
+.orgs{display:flex;gap:14px 36px;justify-content:center;flex-wrap:wrap}
+.orgs span{font:600 clamp(20px,4vw,27px) "Newsreader",serif;padding:4px 0;border-bottom:2px solid var(--acc)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.gal figure{aspect-ratio:1;border-radius:16px;overflow:hidden;cursor:pointer;border:1px solid var(--line)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gal figure:hover img{transform:scale(1.08)}
+.mail{display:block;font:600 clamp(19px,5vw,36px) "Newsreader",serif;text-decoration:none;margin:4px 0;overflow-wrap:anywhere;transition:color .25s}
+.mail.sm{font-size:clamp(16px,3.6vw,20px);color:var(--mute)}.mail:hover{color:var(--acc)}
+.soc{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-size:14.5px}
+footer svg{width:34px;height:34px;color:var(--acc);margin-bottom:8px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+#modal{position:fixed;inset:0;z-index:90;background:rgba(5,8,18,.85);display:none;place-items:center;padding:20px}
+#modal.on{display:grid;animation:fade .3s}
+#mc{width:min(960px,100%)}#mc iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px}#mc img{max-height:84vh;border-radius:14px}
+#x{position:absolute;top:14px;right:18px;font-size:34px;color:#fff;background:none;border:0;cursor:pointer}
+@media(max-width:600px){section{padding:64px 0}.hero{padding-top:44px}}
+@media(pointer:coarse){.btn{padding:9px 18px;min-height:42px}nav a{padding:7px 14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h2::after{transform:none}#splash{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="mk" viewBox="0 0 48 48"><g class="mark"><circle class="rg" cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="6 4.5"/></g><circle cx="24" cy="24" r="14.5" fill="currentColor"/><path d="M20.5 17l12 7-12 7z" fill="#fff"/></symbol></svg>
+<div id="splash"><svg><use href="#mk"/></svg></div>
+<div id="bar"></div>
+<header><div class="wrap top">
+  <a class="logo" href="#top"><span class="av">HS<img id="avimg" alt="" onerror="this.remove()"></span><span id="hn">Hasan Sikder</span></a>
+  <div class="tools">
+    <button class="btn" id="lang" aria-label="Language"><span class="en">বাংলা</span><span class="bn">English</span></button>
+    <button class="btn" id="theme" aria-label="Dark mode"><span id="ti">☾</span></button>
+  </div>
+  <nav id="nav"></nav>
+</div></header>
+<main id="top"></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<div id="modal"><button id="x" aria-label="Close">×</button><div id="mc"></div></div>
+
+<script src="site.js"></script>
+<script>
+/* All text, links and images live in site.js — edit that file, not this one. */
+const $=id=>document.getElementById(id),root=document.documentElement;
+const b=o=>o?`<span class="en">${o.en||''}</span><span class="bn">${o.bn||o.en||''}</span>`:'';
+const PL='<svg viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z" fill="currentColor"/></svg>';
+const yt=u=>(u||'').match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/)?.[1];
+const TYPES={all:[{en:'All',bn:'সব'},'✦'],report:[{en:'Reports',bn:'প্রতিবেদন'},'✎'],video:[{en:'Video',bn:'ভিডিও'},'▶'],photo:[{en:'Photo',bn:'ছবি'},'◉'],human:[{en:'Human interest',bn:'মানবিক'},'♡']};
+const UI={about:{en:'About',bn:'পরিচিতি'},work:{en:'Selected work',bn:'নির্বাচিত কাজ'},exp:{en:'Experience',bn:'কর্মজীবন'},skills:{en:'Skills',bn:'দক্ষতা'},train:{en:'Training',bn:'প্রশিক্ষণ'},intl:{en:'International contributions',bn:'আন্তর্জাতিক অবদান'},gal:{en:'Gallery',bn:'গ্যালারি'},contact:{en:'Contact',bn:'যোগাযোগ'},watch:{en:'Watch',bn:'দেখুন'},more:{en:'Explore my work',bn:'আমার কাজ দেখুন'},open:{en:'Opens the original publication.',bn:'প্রতিটি কাজ মূল প্রকাশনায় নিয়ে যাবে।'},soon:{en:'Featured video coming soon',bn:'নির্বাচিত ভিডিও শিগগিরই আসছে'},cl:{en:'For editorial collaboration and work-related enquiries.',bn:'সম্পাদকীয় সহযোগিতা ও কাজসংক্রান্ত যোগাযোগের জন্য।'}};
+const NAMES={facebook:'Facebook',linkedin:'LinkedIn',youtube:'YouTube',instagram:'Instagram',x:'X'};
+
+function film(v){const id=yt(v.url);
+ if(!id)return`<div class="film empty rv"><div class="pl"><i>${PL}</i></div><div class="cap">${b(UI.soon)}</div></div>`;
+ return`<div class="film rv" data-yt="${id}" data-auto="${v.autoplay?1:0}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt=""><div class="pl"><i>${PL}</i></div><div class="cap">${b(v.title)}</div></div>`}
+
+function build(d){
+ const c=d.contact,S=d.social,sk=d.skills;
+ $('hn').innerHTML=b(d.name);
+ $('avimg').src=d.photo;
+ const nav=[['about',UI.about],['work',UI.work],['experience',UI.exp],['skills',UI.skills],['training',UI.train],['international',{en:'International',bn:'আন্তর্জাতিক'}],['contact',UI.contact]];
+ $('nav').innerHTML=nav.map(n=>`<a href="#${n[0]}">${b(n[1])}</a>`).join('');
+ const words=sk.flatMap(g=>g.items),mq=words.map(w=>`<span>${b(w)}</span>`).join('');
+ const mails=c.emails||[],soc=Object.entries(S).filter(e=>e[1]);
+ $('top').innerHTML=`
+ <div class="hero"><i class="bl"></i><i class="bl"></i><i class="bl"></i><div class="wrap">
+  <div class="orb" id="orb">
+   <svg viewBox="0 0 330 330"><defs><path id="cp" d="M165,165 m-135,0 a135,135 0 1,1 270,0 a135,135 0 1,1 -270,0"/></defs>
+    <text class="en"><textPath href="#cp" textLength="840" lengthAdjust="spacing">${d.ring.en}</textPath></text>
+    <text class="bn"><textPath href="#cp" textLength="840" lengthAdjust="spacing">${d.ring.bn}</textPath></text></svg>
+   <div class="pic"><b>HS</b><img src="${d.photo}" alt="${d.name.en}" onerror="this.remove()"></div>
+   <div class="chip">${PL}</div>
+  </div>
+  <h1><span class="ln a"><span>${b(d.name)}</span></span></h1>
+  <p class="role"><span class="ln b"><span>${b(d.role)}</span></span></p>
+  <p class="tag"><span class="ln c"><span>${b(d.tagline)}</span></span></p>
+  <div class="cta"><a class="p" href="#work">${b(UI.more)}</a><a href="#contact">${b(UI.contact)}</a></div>
+ </div></div>
+ <div class="mq"><div>${mq}${mq}</div></div>
+ <section id="watch"><div class="wrap"><h2 class="rv">${b(UI.watch)}</h2><br>${film(d.featuredVideo)}</div></section>
+ <section id="about"><div class="wrap"><h2 class="rv">${b(UI.about)}</h2>
+  <p class="lead big rv" style="margin-top:20px">${b(d.about)}</p>
+  <div class="grid">${d.pillars.map((p,i)=>`<div class="card rv" style="--d:${i*.12}s"><div class="ic">${p.icon}</div><h3>${b(p.title)}</h3><p>${b(p.text)}</p></div>`).join('')}</div></div></section>
+ <section id="work"><div class="wrap"><h2 class="rv">${b(UI.work)}</h2><p class="lead rv" style="margin-top:12px">${b(UI.open)}</p>
+  <div class="tabs rv" id="tabs">${Object.entries(TYPES).map(([k,v],i)=>`<button class="btn${i?'':' on'}" data-k="${k}">${b(v[0])}</button>`).join('')}</div>
+  <div class="grid" id="works">${d.works.map(w=>{const id=yt(w.url),img=w.image||(id?`https://i.ytimg.com/vi/${id}/hqdefault.jpg`:''),T=TYPES[w.type]||TYPES.report;
+   const th=`<div class="thumb">${img?`<img src="${img}" alt="" loading="lazy" onerror="this.remove()">`:T[1]}${id?`<div class="pl"><i>${PL}</i></div>`:''}</div>`;
+   const inner=`${th}<h3>${b(w.title)}</h3><p>${b(T[0])}</p><small>${w.outlet||''}${w.date?' · '+w.date:''}</small>`;
+   return id?`<div class="card" data-k="${w.type}" data-open data-yt="${id}">${inner}</div>`:`<${w.url?'a':'div'} class="card" data-k="${w.type}" ${w.url?`href="${w.url}" target="_blank" rel="noopener"`:''}>${inner}</${w.url?'a':'div'}>`}).join('')}</div></div></section>
+ <section id="experience"><div class="wrap"><h2 class="rv">${b(UI.exp)}</h2><br><br>
+  <ul class="tl">${d.experience.map(e=>`<li class="rv${e.current?' now':''}"><h3>${b(e.title)}</h3><div class="org">${b(e.org)}</div>${e.period&&e.period.en?`<span class="per">${b(e.period)}</span>`:''}</li>`).join('')}</ul></div></section>
+ <section id="skills"><div class="wrap"><h2 class="rv">${b(UI.skills)}</h2>
+  <div class="cols" style="margin-top:44px">${sk.map((g,i)=>`<div class="rv" style="--d:${i*.12}s"><h3>${b(g.group)}</h3><div class="chips">${g.items.map(x=>`<span>${b(x)}</span>`).join('')}</div></div>`).join('')}</div></div></section>
+ <section id="training"><div class="wrap"><h2 class="rv">${b(UI.train)}</h2><br><br>
+  ${d.training.map(t=>`<div class="card rv" style="max-width:720px;margin:0 auto 20px"><div class="ic">★</div><h3>${b(t.title)}</h3><p>${b(t.org)} · ${b(t.date)}</p><p style="margin-top:10px">${b(t.text)}</p></div>`).join('')}</div></section>
+ <section id="international"><div class="wrap"><h2 class="rv">${b(UI.intl)}</h2><p class="lead rv" style="margin-top:12px">${b(d.international.text)}</p>
+  <div class="orgs rv">${d.international.orgs.map(o=>`<span>${o}</span>`).join('')}</div></div></section>
+ ${(d.gallery||[]).length?`<section id="gallery"><div class="wrap"><h2 class="rv">${b(UI.gal)}</h2><br><div class="gal">${d.gallery.map(g=>`<figure class="rv" data-img="${g.src}"><img src="${g.src}" alt="${g.caption?g.caption.en:''}" loading="lazy"></figure>`).join('')}</div></div></section>`:''}
+ <section id="contact"><div class="wrap"><h2 class="rv">${b(UI.contact)}</h2><p class="lead rv" style="margin-top:12px">${b(UI.cl)}</p>
+  ${mails.map((m,i)=>`<a class="mail rv${i?' sm':''}" href="mailto:${m}">${m}</a>`).join('')}
+  ${c.phone?`<a class="mail sm rv" href="tel:${c.phone.replace(/\s/g,'')}">${c.phone}</a>`:''}
+  <div class="soc rv">${soc.map(([k,u])=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${NAMES[k]||k}</a>`).join('')}</div></div></section>`;
+ $('foot').innerHTML=`<svg><use href="#mk"/></svg><br>© 2026 ${b(d.name)} · ${b(c.location)}`;
+ init();
+}
+
+function init(){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);
+   const f=e.target.dataset;if(f.auto==='1'&&f.yt)play(e.target,true)}}),{threshold:.12});
+ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+ const links=[...document.querySelectorAll('#nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+ const onS=()=>{$('bar').style.width=(scrollY/(root.scrollHeight-innerHeight)*100)+'%';let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur))};
+ addEventListener('scroll',onS,{passive:true});onS();
+ $('tabs').onclick=e=>{const t=e.target.closest('button');if(!t)return;
+  document.querySelectorAll('#tabs .btn').forEach(x=>x.classList.toggle('on',x===t));
+  document.querySelectorAll('#works .card').forEach((c,i)=>{const show=t.dataset.k==='all'||c.dataset.k===t.dataset.k;c.classList.toggle('off',!show);c.style.animation='none';c.offsetHeight;c.style.animation='';c.style.animationDelay=i*.07+'s'})};
+ document.addEventListener('click',e=>{
+  const f=e.target.closest('.film[data-yt]'),w=e.target.closest('.card[data-yt]'),g=e.target.closest('[data-img]');
+  if(f)play(f,false);else if(w)modal(`<iframe src="https://www.youtube-nocookie.com/embed/${w.dataset.yt}?autoplay=1&rel=0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe>`);
+  else if(g)modal(`<img src="${g.dataset.img}" alt="">`)});
+ const orb=$('orb');if(orb&&matchMedia('(hover:hover)').matches)addEventListener('mousemove',e=>{const x=(e.clientX/innerWidth-.5)*10,y=(e.clientY/innerHeight-.5)*10;orb.style.transform=`translate(${x}px,${y}px)`});
+}
+function play(el,mute){el.querySelectorAll('img,.pl,.cap').forEach(n=>n.remove());el.style.cursor='default';
+ el.insertAdjacentHTML('afterbegin',`<iframe src="https://www.youtube-nocookie.com/embed/${el.dataset.yt}?autoplay=1&rel=0&playsinline=1${mute?'&mute=1':''}" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe>`);el.removeAttribute('data-yt')}
+function modal(h){$('mc').innerHTML=h;$('modal').classList.add('on')}
+function shut(){$('modal').classList.remove('on');$('mc').innerHTML=''}
+$('modal').onclick=e=>{if(e.target.id!=='mc'&&!e.target.closest('#mc'))shut()};$('x').onclick=shut;addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
+const ti=()=>$('ti').textContent=root.dataset.theme==='dark'?'☀':'☾';ti();
+$('theme').onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}ti()};
+$('lang').onclick=()=>{root.lang=root.lang==='en'?'bn':'en';try{localStorage.setItem('lang',root.lang)}catch(e){}};
+if(window.SITE)build(window.SITE);else $('top').innerHTML='<div class="wrap" style="padding:120px 22px"><h2>site.js</h2><p class="lead">Could not load site.js. Keep site.js next to index.html.<br>site.js ফাইলটা লোড হয়নি। site.js ফাইলটা index.html এর পাশেই রাখুন।</p></div>';
+</script>
+</body>
+</html>
