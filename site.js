@@ -27,7 +27,7 @@ window.SITE = {
     "x": ""
   },
   "featuredVideo": {
-    "url": "",
+    "url": "https://www.youtube.com/watch?v=mWp7edomgnw",
     "autoplay": false,
     "title": { "en": "Featured video", "bn": "নির্বাচিত ভিডিও" }
   },
